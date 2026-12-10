@@ -21,6 +21,9 @@ const cases = {
     empezar: 'empiece empieces empiece empecemos empiecen', jugar: 'juegue juegues juegue juguemos jueguen', conocer: 'conozca conozcas conozca conozcamos conozcan',
     ir: 'vaya vayas vaya vayamos vayan', ser: 'sea seas sea seamos sean', saber: 'sepa sepas sepa sepamos sepan', seguir: 'siga sigas siga sigamos sigan',
     preferir: 'prefiera prefieras prefiera prefiramos prefieran' },
+  isubj: { hablar: 'hablara hablaras hablara habláramos hablaran', tener: 'tuviera tuvieras tuviera tuviéramos tuvieran', ser: 'fuera fueras fuera fuéramos fueran',
+    pedir: 'pidiera pidieras pidiera pidiéramos pidieran', poder: 'pudiera pudieras pudiera pudiéramos pudieran', comer: 'comiera comieras comiera comiéramos comieran',
+    leer: 'leyera leyeras leyera leyéramos leyeran', decir: 'dijera dijeras dijera dijéramos dijeran', dormir: 'durmiera durmieras durmiera durmiéramos durmieran' },
   perf: { hablar: 'he hablado has hablado ha hablado hemos hablado han hablado', hacer: 'he hecho has hecho ha hecho hemos hecho han hecho' },
 };
 

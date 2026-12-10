@@ -9,6 +9,7 @@ export const TENSES = {
   fut: { n: 'futuro', unlock: 49 },
   cond: { n: 'condicional', unlock: 51 },
   subj: { n: 'subjuntivo presente', unlock: 61 },
+  isubj: { n: 'imperfeito do subjuntivo', unlock: 81 },
 };
 
 const END = {
@@ -98,6 +99,12 @@ export function conj(inf, tense, p) {
     case 'fut': return (vb.fs || inf) + FUT[p];
     case 'cond': return (vb.fs || inf) + COND[p];
     case 'perf': return HAB[p] + ' ' + participle(inf);
+    case 'isubj': {
+      // radical da 3ª pessoa do plural do indefinido: tuvieron → tuvie + ra
+      const base = conj(inf, 'pret', 4).slice(0, -3);
+      const accented = base.replace(/([aeiou])$/, v => ({ a: 'á', e: 'é', i: 'í', o: 'ó', u: 'ú' }[v]));
+      return p === 3 ? accented + 'ramos' : base + ['ra', 'ras', 'ra', '', 'ran'][p];
+    }
     case 'subj': {
       const e = END.subj[c][p];
       if (vb.yo && vb.yo.endsWith('o')) return vb.yo.slice(0, -1) + e;
